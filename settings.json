@@ -1,0 +1,62 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "git_panel": {
+    "sort_by_path": true
+  },
+  "context_servers": {
+    "svelte-mcp": {
+      "enabled": true,
+      "settings": {}
+    }
+  },
+  "agent": {
+    "inline_assistant_model": {
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-latest"
+    },
+    "always_allow_tool_actions": true,
+    "default_model": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5-thinking-latest"
+    },
+    "default_profile": "ask"
+  },
+  "show_edit_predictions": true,
+  "icon_theme": "Catppuccin Mocha",
+  "edit_predictions": {
+    "mode": "subtle",
+    "copilot": {
+      "proxy": null,
+      "proxy_no_verify": null
+    },
+    "enabled_in_text_threads": false
+  },
+  "features": {
+    "edit_prediction_provider": "zed"
+  },
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Catppuccin Mocha - No Italics"
+  },
+  "wrap_guides": [80],
+  "ui_font_family": "JetBrains Mono",
+  "ui_font_size": 16,
+  "ui_font_weight": 400, // Font weight in standard CSS units from 100 to 900.
+  "buffer_font_family": null,
+  "buffer_font_size": 16,
+  "buffer_font_weight": 400,
+  "buffer_line_height": "comfortable",
+  "terminal": {
+    "font_family": "GeistMono Nerd Font",
+    "font_size": 14,
+    "line_height": "standard"
+  }
+}
